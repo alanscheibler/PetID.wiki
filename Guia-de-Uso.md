@@ -1,0 +1,1 @@
+Este guia serve para fornecer aos novos usuários informações de como utilizar o aplicativo PetID.
