@@ -1,0 +1,1 @@
+Durante o desenvolvimento do aplicativo optamos por já ir realizando os testes conforme fossemos avançando. Todos os testes foram manuais.
