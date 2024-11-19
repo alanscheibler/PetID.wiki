@@ -1,3 +1,2 @@
-Como o PetID utiliza API RESTful para comunicação entre suas partes, é necessário saber seus endpoints:
+Como o PetID utiliza supabase, que utiliza GraphQL para comunicação entre suas partes
 
-*ENDPOINTS*
